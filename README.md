@@ -119,8 +119,8 @@ Les **notebooks** sont la trace des résultats du rapport. Les **scripts** de `s
 ## 7. Installation
 
 ```bash
-git clone https://github.com/ryurina/radiography_pulmonaires_cnn.git
-cd radiography_pulmonaires_cnn
+git clone https://github.com/ryurina/brain-tumor-classification-gradcam.git
+cd brain-tumor-classification-gradcam
 python -m venv .venv && source .venv/bin/activate     # Windows : .venv\Scripts\activate
 pip install -r requirements.txt
 ```
